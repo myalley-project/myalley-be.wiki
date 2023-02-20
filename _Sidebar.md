@@ -9,6 +9,7 @@
     <ul>
       <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.11.28-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98">2022.11.28 기획 회의</a></li>
       <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.11.29-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98">2022.11.29 기획 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.01-%EA%B8%B0%ED%9A%8D-%ED%9A%8C%EC%9D%98">2022.12.01 기획 회의</a></li>
     </ul>
   </details>
 
