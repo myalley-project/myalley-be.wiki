@@ -1,6 +1,4 @@
 <h1><a href="https://github.com/myalley-project/myalley-be/wiki/">Home</a></h1>
-# My Alley 👨‍👨‍👦‍👦
-
 
 <h1> 📝 문서 </h1>
        <ul>
