@@ -22,6 +22,6 @@
 <h1> 📝 문서 </h1>
        <ul>
       <li><a href="https://github.com/myalley-project/myalley-be/wiki/ERD">ERD</a></li>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/ERD">USER-FLOW</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/USER-FLOW">USER-FLOW</a></li>
        </ul>
   </details>
