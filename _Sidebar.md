@@ -1,6 +1,14 @@
 # My Alley 👨‍👨‍👦‍👦
 
 
+<h1> 📝 문서 </h1>
+       <ul>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/ERD">ERD</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/USER-FLOW">USER-FLOW</a></li>
+       </ul>
+  </details>
+
+
 <h1> 📆 회의록 </h1>
   <details>
     <summary>
@@ -19,9 +27,10 @@
     </ul>
   </details>
 
-<h1> 📝 문서 </h1>
+
+<h1> 📚 Ground Rule </h1>
        <ul>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/ERD">ERD</a></li>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/USER-FLOW">USER-FLOW</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/ERD">팀문화</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/USER-FLOW">Convention</a></li>
        </ul>
   </details>
