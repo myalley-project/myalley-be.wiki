@@ -4,6 +4,9 @@
 전시회 정보를 한 눈에! 관람객 리뷰와 관람 메이트도 찾아보세요! 
 
 
+이용에 불편함이 있으시거나 궁금한 점이 있으시면 아래의 링크로 문의를 남겨주세요!😃
+[문의하기](https://docs.google.com/forms/d/1UX8MuID74mg9afbzWdIfKU1CagQMA_FoXoDqvORx50w/edit)  
+
 ***
 
 
