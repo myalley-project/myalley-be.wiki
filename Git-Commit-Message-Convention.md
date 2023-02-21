@@ -1,7 +1,7 @@
 <html>
 <body>
-<!--StartFragment--><h2>🖤 커밋 메시지 컨벤션</h2>
-<p>&lt;aside&gt;
+<!--StartFragment--><h2> 커밋 메시지 컨벤션</h2>
+<p>
 ✅</p>
 <h3>1. 커밋 유형 지정</h3>
 <ul>
@@ -43,7 +43,7 @@ ReadMe | 리드미파일 추가, 수정, 삭제
 - 변경 내용 2
 - 변경 내용 3
 </code></pre>
-<p>&lt;/aside&gt;</p>
+<p></p>
 <!--EndFragment-->
 </body>
 </html>
