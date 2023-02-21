@@ -42,6 +42,41 @@
     </ul>
   </details>
 
+ <details>
+  <summary>
+       백엔드
+    </summary>
+    <ul>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.08-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2022.12.08 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.14-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2022.12.14 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.21-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2022.12.21 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.28-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2022.12.28 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.04-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2023.01.04 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.11">2023.01.11 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.18-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2023.01.18 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.25-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2023.01.25 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.02.01-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2023.02.01 주간 회의</a></li>
+    </ul>
+  </details>
+
+
+ <details>
+  <summary>
+       프론트엔드
+    </summary>
+    <ul>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.08-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2022.12.08 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.14-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2022.12.14 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.21-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2022.12.21 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.28-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2022.12.28 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.04-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2023.01.04 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.11">2023.01.11 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.18-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2023.01.18 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.25-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2023.01.25 주간 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.02.01-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2023.02.01 주간 회의</a></li>
+    </ul>
+  </details>
+
 
 <h1> 📚 Ground Rule </h1>
        <ul>
