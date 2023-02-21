@@ -48,7 +48,7 @@
        백엔드
     </summary>
     <ul>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.08-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2022.12.21 백엔드 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.21-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98">2022.12.21 백엔드 회의</a></li>
       <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.14-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2022.12.23 백엔드 회의</a></li>
       <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.21-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2022.12.28 백엔드 회의</a></li>
       <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.28-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2022.12.29 백엔드 회의</a></li>
