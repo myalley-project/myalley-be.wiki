@@ -7,7 +7,7 @@
 ***
 
 
-## 팀원 👨‍👨‍👧‍👧👩‍👦‍👦
+## 팀원 👨‍👨‍👧‍👧👨‍👨‍👧‍👧
 
 
 |                                                              P.O & Backend                                                               |                                                              P.O & Backend                                                               |                                                                 Backend                                                                  |                                                                 DevOps                                                                  |                                                                Frontend                                                                 |                                                                Frontend                                                                 |                                                                Frontend                                                                 |                                                                Designer                                                                 |
