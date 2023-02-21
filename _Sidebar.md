@@ -50,14 +50,14 @@
     <ul>
       <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.21-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98">2022.12.21 백엔드 회의</a></li>
       <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.23-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98">2022.12.23 백엔드 회의</a></li>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.21-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2022.12.28 백엔드 회의</a></li>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.28-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2022.12.29 백엔드 회의</a></li>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.04-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2023.01.02 백엔드 회의</a></li>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.04-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2023.01.10 백엔드 회의</a></li>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.18-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2023.01.12 백엔드 회의</a></li>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.25-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2023.01.13 백엔드 회의</a></li>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.25-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2023.01.30 백엔드 회의</a></li>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.02.01-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EC%9D%98">2023.02.15 백엔드 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.28-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98">2022.12.28 백엔드 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2022.12.29-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98">2022.12.29 백엔드 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.02-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98">2023.01.02 백엔드 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.10-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98">2023.01.10 백엔드 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.12-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98">2023.01.12 백엔드 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.13-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98">2023.01.13 백엔드 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.01.30-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98">2023.01.30 백엔드 회의</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/2023.02.15-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98-(%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B4%80%EB%A0%A8)">2023.02.15 백엔드 회의</a></li>
     </ul>
   </details>
 
