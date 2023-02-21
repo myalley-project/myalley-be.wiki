@@ -78,6 +78,6 @@
 <h1> 📚 Ground Rule </h1>
        <ul>
       <li><a href="https://github.com/myalley-project/myalley-be/wiki/ERD">팀문화</a></li>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/USER-FLOW">Convention</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/Git-Commit-Message-Convention">Git Commit Message Convention</a></li>
        </ul>
   </details>
