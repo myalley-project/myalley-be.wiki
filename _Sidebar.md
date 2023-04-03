@@ -2,7 +2,7 @@
 
 <h1> 📝 문서 </h1>
        <ul>
-      <li><a href="https://github.com/myalley-project/myalley-be/wiki/ERD">DB Schema</a></li>
+      <li><a href="https://github.com/myalley-project/myalley-be/wiki/DB-Schema">DB Schema</a></li>
       <li><a href="https://github.com/myalley-project/myalley-be/wiki/USER-FLOW">USER-FLOW</a></li>
       <li><a href="https://flint-quasar-e24.notion.site/API-77fb0b5a78d64873a8feece00fbe0d70">API 문서</a></li>
        </ul>
